@@ -1,24 +1,28 @@
 class Solution {
 public:
-    void solution(int sum,vector<vector<int>> &res,vector <int> &temp,vector<int>& candidates,int n,int target,int idx){
-        if(sum==target ){ res.push_back(temp);return;}
-        if(idx==n)return;
-        if(sum<target){
-            temp.push_back(candidates[idx]);
-            sum+=candidates[idx];
-            solution(sum,res,temp,candidates,n,target,idx);
-            int removed=temp[temp.size()-1];
-            sum-=removed;
-            temp.pop_back();
-        }
-        solution(sum,res,temp,candidates,n,target,idx+1);
+    int sum=0;
+   void helper(vector<int> &candidates,int target,vector<vector<int>> &res,vector<int> &temp,int i,int n){
+    if(i==n || sum>target){
+        return;
     }
+    if(sum==target){res.push_back(temp);return;}
+
+   //pick
+     sum+=candidates[i];
+        temp.push_back(candidates[i]);
+        helper(candidates,target,res,temp,i,n);
+     
+    //unpick
+    
+    sum-=candidates[i];
+    temp.pop_back();
+    helper(candidates,target,res,temp,i+1,n);
+   
+   }
     vector<vector<int>> combinationSum(vector<int>& candidates, int target) {
-        int sum=0;
-        vector<vector<int>> res;
-         vector<int> temp;
-        int n=candidates.size();int idx=0;
-        solution(sum,res,temp,candidates,n,target,idx);
+        vector<vector<int>>res;vector<int>temp;
+      int i=0;int n=candidates.size();
+        helper(candidates,target,res,temp,i,n);
         return res;
     }
 };
