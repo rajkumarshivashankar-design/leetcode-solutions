@@ -202,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0520-detect-capital](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0520-detect-capital) |
 | [0709-to-lower-case](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0709-to-lower-case) |
 | [2351-first-letter-to-appear-twice](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/2351-first-letter-to-appear-twice) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3856-trim-trailing-vowels](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/3856-trim-trailing-vowels) |
 | [3884-first-matching-character-from-both-ends](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search Tree
@@ -273,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0039-combination-sum) |
 | [0078-subsets](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0078-subsets) |
 | [0113-path-sum-ii](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0113-path-sum-ii) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## DP on Trees
 |  |
 | ------- |
@@ -308,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0389-find-the-difference) |
 | [0832-flipping-an-image](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0832-flipping-an-image) |
 | [2351-first-letter-to-appear-twice](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/2351-first-letter-to-appear-twice) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Counting
 |  |
 | ------- |
