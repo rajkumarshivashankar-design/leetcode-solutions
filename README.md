@@ -141,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1480-running-sum-of-1d-array](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/1679-max-number-of-k-sum-pairs) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2104-sum-of-subarray-ranges](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/3487-maximum-unique-subarray-sum-after-deletion) |
 | [3842-toggle-light-bulbs](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
@@ -195,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0877-stone-game) |
 | [1248-count-number-of-nice-subarrays](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/1248-count-number-of-nice-subarrays) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## String
 |  |
 | ------- |
@@ -280,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0039-combination-sum) |
 | [0078-subsets](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0078-subsets) |
 | [0113-path-sum-ii](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0113-path-sum-ii) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## DP on Trees
 |  |
@@ -318,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0461-hamming-distance](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0461-hamming-distance) |
 | [0477-total-hamming-distance](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0477-total-hamming-distance) |
 | [0832-flipping-an-image](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0832-flipping-an-image) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2351-first-letter-to-appear-twice](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/2351-first-letter-to-appear-twice) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Counting
@@ -443,4 +447,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0743-network-delay-time) |
+## Combinatorics
+|  |
+| ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
+## Enumeration
+|  |
+| ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
 <!---LeetCode Topics End-->
