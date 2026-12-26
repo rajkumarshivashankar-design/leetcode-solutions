@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0100-same-tree) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0057-insert-interval](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0057-insert-interval) |
 | [0073-set-matrix-zeroes](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0073-set-matrix-zeroes) |
 | [0078-subsets](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0090-subsets-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0137-single-number-ii](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0137-single-number-ii) |
@@ -205,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0058-length-of-last-word](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0058-length-of-last-word) |
+| [0079-word-search](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0131-palindrome-partitioning) |
 | [0345-reverse-vowels-of-a-string](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0345-reverse-vowels-of-a-string) |
@@ -288,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0046-permutations) |
 | [0077-combinations](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0090-subsets-ii) |
 | [0113-path-sum-ii](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0113-path-sum-ii) |
 | [0131-palindrome-partitioning](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0131-palindrome-partitioning) |
@@ -358,6 +362,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0073-set-matrix-zeroes) |
+| [0079-word-search](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0695-max-area-of-island) |
