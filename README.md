@@ -202,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0877-stone-game) |
 | [1248-count-number-of-nice-subarrays](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [3894-traffic-signal-color](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -219,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3856-trim-trailing-vowels](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/3856-trim-trailing-vowels) |
 | [3884-first-matching-character-from-both-ends](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -408,6 +410,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0735-asteroid-collision) |
 | [0832-flipping-an-image](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/0832-flipping-an-image) |
 | [3842-toggle-light-bulbs](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/rajkumarshivashankar-design/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Union-Find
 |  |
 | ------- |
